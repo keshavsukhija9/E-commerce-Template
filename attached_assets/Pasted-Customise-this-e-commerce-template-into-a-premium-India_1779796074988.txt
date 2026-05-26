@@ -1,0 +1,144 @@
+Customise this e-commerce template into a premium Indian ethnic wear store called "Sukhija's Ethnic Collection". This is a standalone direct-to-consumer brand selling semi-stitched ladies suits (salwar kameez / Punjabi suits) pan India. No references to any physical store or location.
+
+---
+
+BRAND IDENTITY
+
+Name: Sukhija's Ethnic Collection
+Tagline: "Woven in Tradition. Worn with Pride."
+Positioning: Mass-premium — accessible luxury. Think Manyavar-level trust and Fabindia-level ethnic authenticity but for women's suits.
+Tone: Warm, trustworthy, graceful, rooted in Indian heritage. Not flashy. Not discount-driven. Premium but not unapproachable.
+
+---
+
+COLOR PALETTE
+
+Primary: Deep Ivory / Warm Cream (#F5EFE0)
+Accent 1: Royal Maroon (#7B1C2E)
+Accent 2: Antique Gold (#C49A3C)
+Text: Charcoal (#2C2C2C)
+Background: Off-white / Linen texture feel
+Avoid: Neon colors, stark white, plain black backgrounds
+
+---
+
+TYPOGRAPHY
+
+Headings: Cormorant Garamond (serif, elegant, Indian-wedding-invite feel)
+Subheadings: Playfair Display
+Body: Lato or DM Sans (clean readability)
+Decorative accents: Use thin gold dividers, not thick lines
+
+---
+
+HOMEPAGE SECTIONS (in order)
+
+1. NAVBAR
+- Logo: "Sukhija's Ethnic Collection" in Cormorant Garamond, gold color
+- Navigation links: Home | Collections | New Arrivals | About Us | Contact
+- Right side: Search icon, Wishlist icon, Cart icon
+- Sticky navbar, subtle drop shadow on scroll
+- No discount banners or sale timers in navbar
+
+2. HERO SECTION
+- Full-width image carousel (3 slides)
+- Use placeholder images of models in ethnic suits (women wearing salwar kameez / suits with dupattas)
+- Overlay text on each slide:
+  Slide 1: "Elegance in Every Thread" — CTA: "Explore Collection"
+  Slide 2: "Semi-Stitched Suits for Every Occasion" — CTA: "Shop Now"
+  Slide 3: "Crafted for the Modern Indian Woman" — CTA: "View New Arrivals"
+- Text should be white/ivory with a subtle dark gradient overlay on image
+- CTA buttons: Maroon background, gold border, cream text
+
+3. TRUST BANNER (thin horizontal strip below hero)
+- 4 icons with text in a row:
+  🪡 Premium Fabric Quality | 🚚 Pan India Delivery | ↩ Easy Returns | ✅ 10,000+ Happy Customers
+- Background: Maroon strip, gold/cream text
+
+4. FEATURED COLLECTIONS (grid)
+- Section heading: "Our Collections" (Cormorant Garamond, centered)
+- 3 collection cards: Cotton Suits | Georgette Suits | Embroidered Suits
+- Each card: Full image, collection name, "Explore" button
+- Hover effect: slight zoom on image, gold border appears
+
+5. NEW ARRIVALS (product grid)
+- Section heading: "New Arrivals"
+- 8 product cards showing semi-stitched suits
+- Each product card:
+  - Model image (portrait ratio)
+  - Product name (e.g., "Floral Printed Cotton Suit")
+  - Price (e.g., ₹1,299)
+  - "Add to Wishlist" heart icon
+  - "View Details" button
+- Subtle card shadow, no garish discount badges unless needed
+
+6. WHY CHOOSE US SECTION
+- 4 feature blocks with icons:
+  🎨 Handpicked Designs — Curated ethnic prints and embroideries
+  ✂️ Semi-Stitched Freedom — Tailored to your exact fit
+  🛡️ Quality Assured — Fabric checked before every dispatch
+  💬 Dedicated Support — Real humans, real help
+- Background: Light cream with gold accents
+
+7. TESTIMONIALS
+- 3 customer review cards
+- Star ratings, customer name, city (e.g., "Priya S., Jaipur")
+- Warm, believable review text about fabric quality and fit
+- Section heading: "Loved Across India"
+
+8. INSTAGRAM / LOOKBOOK STRIP
+- Heading: "Wear It Your Way"
+- 6 square image placeholders (model photos in suits)
+- Subtle hover overlay with camera icon
+- No actual Instagram API needed — just visual grid
+
+9. FOOTER
+- Logo + tagline
+- Links: Collections | FAQs | Shipping Policy | Return Policy | Privacy Policy | Contact Us
+- Contact info: Email (placeholder), WhatsApp button
+- Payment icons: UPI, Visa, Mastercard, RuPay, COD
+- "Made with love in India 🇮🇳" line
+- Copyright: © 2025 Sukhija's Ethnic Collection. All rights reserved.
+- No social media links unless added later
+
+---
+
+PRODUCT DETAIL PAGE
+
+- Large image gallery (left) + product info (right)
+- Product name, price in INR
+- Fabric type, work type (printed / embroidered / plain), occasion tag
+- Size guide for semi-stitched (top length, bottom, dupatta)
+- "Add to Cart" (maroon button) + "Add to Wishlist" (gold outline)
+- Shipping info: "Free shipping above ₹999 | Delivered in 5–7 days"
+- You May Also Like section below
+
+---
+
+CART & CHECKOUT
+
+- Clean minimal cart page
+- Razorpay / UPI / COD payment options visible
+- Trust badge: "100% Secure Checkout"
+- Order summary with GST shown separately
+
+---
+
+ABOUT US PAGE
+
+- Headline: "Our Story"
+- Short brand story (2 paragraphs): A family's love for Indian craftsmanship, bringing authentic ethnic suits to women across India. No mention of any physical shop or city.
+- Values: Authenticity, Quality, Inclusivity
+- Warm earthy aesthetic with a model image
+
+---
+
+DESIGN NOTES
+
+- All placeholder images: Use ethnic fashion photography style (Indian women, suits/salwar kameez, natural lighting, clean backgrounds)
+- Subtle gold dividers between sections
+- No aggressive pop-ups or exit-intent spam
+- Avoid: countdown timers, "Only 2 left!" fake urgency, or aggressive discount badges
+- Mobile-first responsive layout
+- Smooth page transitions and soft hover animations throughout
+- Overall feel: Like walking into a premium ethnic boutique — calm, curated, confident

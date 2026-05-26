@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Sukhija's Ethnic Collection"
+version = "1.0.0"
+id = "artifacts/sukhija"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 21776
+
+[services.development]
+run = "pnpm --filter @workspace/sukhija run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/sukhija", "run", "build" ]
+publicDir = "artifacts/sukhija/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21776"
+BASE_PATH = "/"

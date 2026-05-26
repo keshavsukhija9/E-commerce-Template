@@ -1,0 +1,62 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "7nPdIQ4hx6uqxl5oyoJfS"
+uri = "file://artifacts/sukhija/public/images/hero-1.png"
+type = "image"
+title = "Elegant salwar suit fashion photography"
+
+[[generated]]
+id = "4uE87cdE2UoYAIq227cL1"
+uri = "file://artifacts/sukhija/public/images/hero-2.png"
+type = "image"
+title = "Festive ethnic suit fashion photography"
+
+[[generated]]
+id = "bEuh2w_hjWGwD2p27t8Qj"
+uri = "file://artifacts/sukhija/public/images/hero-3.png"
+type = "image"
+title = "Modern Indian ethnic wear"
+
+[[generated]]
+id = "x8HNfjK8C7r56d1lKS7gP"
+uri = "file://artifacts/sukhija/public/images/col-cotton.png"
+type = "image"
+title = "Cotton suit modeling"
+
+[[generated]]
+id = "E8xKVdQHHXRqRu7oLIDCN"
+uri = "file://artifacts/sukhija/public/images/col-georgette.png"
+type = "image"
+title = "Georgette suit modeling"
+
+[[generated]]
+id = "ZFgIC51BBQQ_Gvy5YH7iX"
+uri = "file://artifacts/sukhija/public/images/col-embroidered.png"
+type = "image"
+title = "Embroidered suit modeling"
+
+[[generated]]
+id = "wi4mm_QrizNvAcr8_fUvk"
+uri = "file://artifacts/sukhija/public/images/prod-1.png"
+type = "image"
+title = "Floral printed cotton suit"
+
+[[generated]]
+id = "80Vh7sQPqe8joXpuOXoTE"
+uri = "file://artifacts/sukhija/public/images/prod-2.png"
+type = "image"
+title = "Embroidered georgette suit"
+
+[[generated]]
+id = "dd7ot7E3i0b3ZhJpVzgtF"
+uri = "file://artifacts/sukhija/public/images/prod-3.png"
+type = "image"
+title = "Mirror work salwar set"
+
+[[generated]]
+id = "OccJM4so_HqqmX_UU2Jzb"
+uri = "file://artifacts/sukhija/public/images/about.png"
+type = "image"
+title = "Artisan embroidery workspace"
